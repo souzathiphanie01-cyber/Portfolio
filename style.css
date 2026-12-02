@@ -1,0 +1,134 @@
+body {
+    background-color: #F5EFE6;
+    font-family: Arial, sans-serif;
+    color: #4b3428;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+#portifolio {
+    font-family: 'Georgia', serif;
+    color: #4B3428;
+    text-align: center;
+    display: block;
+    margin: auto;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #A47755;
+    display: block;
+    margin: 25px auto;
+}
+
+.cartao {
+    background-color:#FFFCF8;
+    padding:20px;
+    border-radius:15px;
+    max-width:800px;
+    margin:20px auto;
+    box-shadow: 0 4px 12px #00000015;
+    transition: 0.3s;
+}
+
+h2 {
+    color: #4B3428;
+    border-bottom:2px solid #D8C3A5;
+    padding-bottom: 10px;
+}
+
+a {
+    color: #80583D;
+}
+
+.cartao:hover {
+    transform: translateY(-5px);
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background-color: #D8C3A5;
+    border-radius: 15px;
+}
+
+header p {
+    color: #4B3428;
+    font-size: 16px;
+    margin: 5px;
+}
+
+nav {
+    display:flex;
+    justify-content: center;
+    gap: 25px;
+    background-color: #4B3428;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}   
+
+nav a {
+    color: #ebca9f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.habilidades {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+}
+
+.habilidades li {
+    background-color: #D8C3A5;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #4B3428;
+    color: #ebca9f;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    header img {
+        width: 120px;
+        height: 120px;
+    }
+
+    header {
+    padding: 20px;
+    }
+
+    #portifolio {
+    font-size: 26px;
+    }
+
+    #contato a {
+    overflow-wrap: anywhere;
+    }
+}
