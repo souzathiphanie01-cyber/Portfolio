@@ -4,6 +4,10 @@
 ![CSS3](https://img.shields.io/badge/CSS3-A47755?style=for-the-badge&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-4B3428?style=for-the-badge&logo=javascript&logoColor=white)
 
+## 🖥️ Prévia do projeto
+
+[![Prévia do portfólio](./preview.png)](https://souzathiphanie01-cyber.github.io/Portfolio/)
+
 ## 📌 Sobre o projeto
 
 Meu primeiro portfólio profissional, desenvolvido durante minha graduação em Análise e Desenvolvimento de Sistemas.
